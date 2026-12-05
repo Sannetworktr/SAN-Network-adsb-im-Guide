@@ -1,8 +1,9 @@
-## Simplified station setup · 5 December 2026
+## Connect, verify and claim
 
-1. Open https://www.sannetwork.net/connect/adsb?lang=en and select your existing setup. No extra container is needed for an existing decoder.
-2. In Member → Stations → Add station, name the receiver, select ADS-B and create its sending connection with the Data Supply Declaration. Copy the station-specific connector. Keep existing connections and UUIDs; do not rotate them for this guide.
-3. Append the SAN connector without replacing other destinations. After real positions are accepted, refresh Stations, claim the station and save antenna location and equipment. A socket connection alone does not confirm accepted positions.
+1. Sign in, then open the [ADSB setup guide](https://www.sannetwork.net/connect/adsb?lang=en). Choose your decoder or local source and name the station.
+2. Create a sending connection for that receiver and data type. Apply the generated setup locally and start the sender. Keep existing keys, UUIDs and feed destinations.
+3. In **Member → Stations**, verify an accepted upload from that connection. If **Check data flow** is available, use it to find the matching station.
+4. Open the claim form, save the location and equipment, then confirm the station and its last-received time under **Stations**.
 
 MLAT is optional after claiming ADS-B: https://www.sannetwork.net/connect/mlat?lang=en . Use the same station’s ADS-B sending key and accurate antenna latitude, longitude and height above mean sea level. Connected / waiting for peers is different from synchronized. Never send MLAT results back as raw receiver input.
 
